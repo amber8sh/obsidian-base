@@ -1,0 +1,2 @@
+-- obsidian-base — minimal Lua helper module
+-- Author: @amber8sh
